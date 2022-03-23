@@ -1,6 +1,7 @@
 ## General Research
 1. [Youtube - WhatsApp handles 3 MILLION TCP Connections Per Server! How do they do it? Let us discuss](https://youtu.be/vQ5o4wPvUXg)
-
+2. [Medium - WhatsApp-Engineering Inside-1](https://medium.com/codingurukul/whatsapp-engineering-inside-1-1ef4845ff784)
+3. [Medium - WhatsApp-Engineering Inside-2](https://medium.com/codingurukul/whatsapp-engineering-inside-2-bdd1ec354748)
 
 
 ## Golang   
